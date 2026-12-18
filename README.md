@@ -6,6 +6,7 @@ Java와 Spring Boot 기반 백엔드 설계와 문제 추적 역량에 서비스
 
 - **Email**: [hong-minae@naver.com](mailto:hong-minae@naver.com)
 - **Resume**: [meohin.github.io](https://meohin.github.io/)
+- **Portfolio**: [meohin.github.io/#attachments](https://meohin.github.io/#attachments) (HTML 슬라이드 9종)
 - **Blog**: [blog.naver.com/meohin](https://blog.naver.com/meohin)
 - **GitHub**: [github.com/MEOHIN](https://github.com/MEOHIN)
 
@@ -60,6 +61,26 @@ Java와 Spring Boot 기반 백엔드 설계와 문제 추적 역량에 서비스
 - **데이터 설계·SQL**: 작업(`Task`)과 측정 기록(`TaskMeasures`)을 1:N으로 분리하고 네이티브 SQL로 최신 측정 이력 조회
 - **상태 관리·타이머**: `TaskStatus` enum(`STANDBY`, `ING`, `PAUSE`)과 상태 패턴 기반 상태 전환, 1초 단위 타이머 및 주기적 서버 동기화·동적 도표 시각화 구현
 - **인증·배포**: Spring Security 및 `AuthenticationProvider` 인증 구현, 요구사항 설계부터 649커밋(개발 기록 199건) 개발 및 AWS Lightsail·Nginx·SSL 배포
+
+---
+
+## Portfolio (HTML 슬라이드)
+
+> 진행 중 프로젝트 강조 · 클릭 시 16:9 슬라이드 열기 · 전체 목록: [meohin.github.io/#attachments](https://meohin.github.io/#attachments)
+
+**⭐ [03. Threads 게시물 자동화 도구](https://meohin.github.io/portfolio/03_Threads_%EC%9E%90%EB%8F%99%ED%99%94%EB%8F%84%EA%B5%AC/)** *(진행 중 · 2026.12 ~ · 13장 · AI Product Engineering)*
+기획·설계 기준 확정 후 Claude Code로 초안(25커밋) 구현 · 9개 도메인 계층 분리 · 6단계 상태 전이 · `pytest` 262개 통과 · 실사용 UX 개선 사이클 진행 중
+
+| 포트폴리오 | 내용 | 분량 |
+| :--- | :--- | :---: |
+| [00. 종합 포트폴리오](https://meohin.github.io/portfolio/00_%EC%A2%85%ED%95%A9_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/) | Java/Spring 백엔드 · 현장 문제 해결 · AI 활용 핵심 3종 통합 요약 | 13장 |
+| [01. SSOUL](https://meohin.github.io/portfolio/01_SSOUL/) | 8인 팀 AI 칵테일 추천 · MyBar 재저장·커서 조회·S3 예외 추적 | 7장 |
+| [02. TimeTrainer](https://meohin.github.io/portfolio/02_TimeTrainer/) | 개인 서비스 649커밋 · 1:N 모델링·네이티브 SQL·AWS Lightsail 배포 | 9장 |
+| [04. BOOKBOOK](https://meohin.github.io/portfolio/04_BOOKBOOK/) | 5인 팀 P2P 도서 대여 · 기획 주도·반납 상태 정합성·AI Kotlin 전환 | 7장 |
+| [05. Grids & Circles](https://meohin.github.io/portfolio/05_Grids_and_Circles/) | 5인 팀 카페 주문 · Claude 활용 Next.js UI·이미지 업로드 BE 수정 | 6장 |
+| [06. MEBOARD](https://meohin.github.io/portfolio/06_MEBOARD/) | 개인 게시판 · 19일 CRUD·JPA 연관관계·Security 회원 관리 | 6장 |
+| [07. SBB (SpringBootBoard)](https://meohin.github.io/portfolio/07_SBB/) | Spring 입문 게시판 · H2/PostgreSQL 분리·BCrypt·Lightsail SSL 배포 | 6장 |
+| [08. 재고 관리 개선](https://meohin.github.io/portfolio/08_Inventory/) | 198개 품목 전수조사 · 입출고 기록과 Google Sheets 재고 집계 자동화 | 7장 |
 
 ---
 
