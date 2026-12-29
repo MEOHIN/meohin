@@ -26,12 +26,19 @@ Java와 Spring Boot 기반 백엔드 설계와 문제 추적 역량에 서비스
 | :--- | :--- |
 | **Backend** | Java, Spring Boot, Spring Data JPA, Spring Security, REST API, Kotlin, Python, FastAPI, SQLAlchemy, Alembic |
 | **Frontend** | Next.js, React, TypeScript, JavaScript, Thymeleaf, HTML5/CSS3, Tailwind CSS |
-| **Database & Infra** | MySQL, PostgreSQL, SQLite, AWS Lightsail, AWS S3, Nginx, Git, GitHub, GitLab |
+| **Database & Infra** | MySQL, PostgreSQL, SQLite, AWS Lightsail, AWS S3, Nginx, Git, GitHub, GitHub Actions, GitLab |
 | **AI & Product / QA** | Claude Code, Codex CLI, Python (Selenium), Figma, WBS, QA, Excel, Google Sheets |
 
 ---
 
 ## Projects
+
+### [음성 업무일지](https://github.com/MEOHIN/voice-worklog) — 말로 기록하면 업무일지 양식을 채워 주는 웹 앱 *(Personal · MVP 완성)*
+`Python` `FastAPI` `SQLite` `SQLAlchemy` `Next.js` `TypeScript` `OpenAI STT` `Claude API` `GitHub Actions` `Claude Code`
+- **[데모 영상 (89초)](https://youtu.be/VXAvOU0977o)**: 녹음 → 자동 정리 → 근거 확인 → PDF → 이월 → 검색
+- **설계**: 아키텍처·기능 구조·정보구조 문서와 ADR 12개를 정리하고, STT·LLM·PDF를 Port/Adapter로 분리해 API 키 없이도 Fake 어댑터로 실행·테스트 가능
+- **LLM 결과 검증**: 모델이 제시한 근거 문장이 받아 적은 글에 실제로 있는지 서버 코드로 대조해 항목별 상태 표시
+- **검사·배포**: 푸시마다 GitHub Actions로 테스트·린트·타입·빌드를 검사하고(백엔드 테스트 65개), 통과한 커밋만 개인 서버에 자동 반영하며 실패 시 이전 버전과 DB로 복구
 
 ### Threads 게시물 자동화 도구 — 소재 수집부터 AI 초안 생성·예약 발행을 잇는 웹 앱 *(Personal · 진행 중)*
 `Python` `FastAPI` `SQLite` `SQLAlchemy` `Alembic` `React` `TypeScript` `Claude Code`
@@ -68,19 +75,19 @@ Java와 Spring Boot 기반 백엔드 설계와 문제 추적 역량에 서비스
 
 > 진행 중 프로젝트 강조 · 클릭 시 16:9 슬라이드 열기 · 전체 목록: [meohin.github.io/#attachments](https://meohin.github.io/#attachments)
 
-**⭐ [03. Threads 게시물 자동화 도구](https://meohin.github.io/portfolio/03_Threads_%EC%9E%90%EB%8F%99%ED%99%94%EB%8F%84%EA%B5%AC/)** *(진행 중 · 2026.12 ~ · 13장 · AI Product Engineering)*
+**⭐ [03. Threads 게시물 자동화 도구](https://meohin.github.io/portfolio/03_Threads_%EC%9E%90%EB%8F%99%ED%99%94%EB%8F%84%EA%B5%AC/)** *(진행 중 · 2026.12 ~ · 9장 · AI Product Engineering)*
 기획·설계 기준 확정 후 Claude Code로 초안(25커밋) 구현 · 9개 도메인 계층 분리 · 6단계 상태 전이 · `pytest` 262개 통과 · 실사용 UX 개선 사이클 진행 중
 
 | 포트폴리오 | 내용 | 분량 |
 | :--- | :--- | :---: |
 | [00. 종합 포트폴리오](https://meohin.github.io/portfolio/00_%EC%A2%85%ED%95%A9_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/) | Java/Spring 백엔드 · 현장 문제 해결 · AI 활용 핵심 3종 통합 요약 | 13장 |
 | [01. SSOUL](https://meohin.github.io/portfolio/01_SSOUL/) | 8인 팀 AI 칵테일 추천 · MyBar 재저장·커서 조회·S3 예외 추적 | 7장 |
-| [02. TimeTrainer](https://meohin.github.io/portfolio/02_TimeTrainer/) | 개인 서비스 649커밋 · 1:N 모델링·네이티브 SQL·AWS Lightsail 배포 | 9장 |
-| [04. BOOKBOOK](https://meohin.github.io/portfolio/04_BOOKBOOK/) | 5인 팀 P2P 도서 대여 · 기획 주도·반납 상태 정합성·AI Kotlin 전환 | 7장 |
-| [05. Grids & Circles](https://meohin.github.io/portfolio/05_Grids_and_Circles/) | 5인 팀 카페 주문 · Claude 활용 Next.js UI·이미지 업로드 BE 수정 | 6장 |
+| [02. TimeTrainer](https://meohin.github.io/portfolio/02_TimeTrainer/) | 개인 서비스 649커밋 · 1:N 모델링·네이티브 SQL·AWS Lightsail 배포 | 8장 |
+| [04. BOOKBOOK](https://meohin.github.io/portfolio/04_BOOKBOOK/) | 5인 팀 P2P 도서 대여 · 기획 주도·반납 상태 정합성·AI Kotlin 전환 | 8장 |
+| [05. Grids & Circles](https://meohin.github.io/portfolio/05_Grids_and_Circles/) | 5인 팀 카페 주문 · Claude 활용 Next.js UI·이미지 업로드 BE 수정 | 7장 |
 | [06. MEBOARD](https://meohin.github.io/portfolio/06_MEBOARD/) | 개인 게시판 · 19일 CRUD·JPA 연관관계·Security 회원 관리 | 6장 |
 | [07. SBB (SpringBootBoard)](https://meohin.github.io/portfolio/07_SBB/) | Spring 입문 게시판 · H2/PostgreSQL 분리·BCrypt·Lightsail SSL 배포 | 6장 |
-| [08. 재고 관리 개선](https://meohin.github.io/portfolio/08_Inventory/) | 198개 품목 전수조사 · 입출고 기록과 Google Sheets 재고 집계 자동화 | 7장 |
+| [08. 재고 관리 개선](https://meohin.github.io/portfolio/08_Inventory/) | 198개 품목 전수조사 · 입출고 기록과 Google Sheets 재고 집계 자동화 | 8장 |
 
 ---
 
