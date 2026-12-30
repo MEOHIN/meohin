@@ -66,7 +66,7 @@ Java와 Spring Boot 기반 백엔드 설계와 문제 추적 역량에 서비스
 ### [TimeTrainer](https://github.com/MEOHIN/todo-pe) — 작업 시간 예측 및 관리 서비스 *(Personal)*
 `Java` `Spring Boot` `Spring Data JPA` `MySQL` `AWS Lightsail` `Nginx`
 - **데이터 설계·SQL**: 작업(`Task`)과 측정 기록(`TaskMeasures`)을 1:N으로 분리하고 네이티브 SQL로 최신 측정 이력 조회
-- **상태 관리·타이머**: `TaskStatus` enum(`STANDBY`, `ING`, `PAUSE`)과 상태 패턴 기반 상태 전환, 1초 단위 타이머 및 주기적 서버 동기화·동적 도표 시각화 구현
+- **상태 관리·타이머**: `TaskStatus` enum(`STANDBY`, `ING`, `PAUSE`) 기반 상태 전환, DB에 저장된 시각과 누적 시간을 기준으로 계산하는 1초 단위 타이머 및 예상·실제 시간 비교 그래프 구현
 - **인증·배포**: Spring Security 및 `AuthenticationProvider` 인증 구현, 요구사항 설계부터 649커밋(개발 기록 199건) 개발 및 AWS Lightsail·Nginx·SSL 배포
 
 ---
