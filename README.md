@@ -1,4 +1,4 @@
-# 홍민애 (Hong Min-ae)
+# 홍민애 (Hong Min-Ae)
 
 **Java/Spring Boot 백엔드 개발자 · AI 기반 Product Engineer**
 
